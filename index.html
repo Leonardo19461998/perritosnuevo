@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Banda de Sarita - Refugio de animales</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado-sitio">
+    <a class="logo-principal" href="file:///C:/Users/Usuario/Documents/Codex/2026-06-23/desarrollar-el-sitio-en-html-y/outputs/index.html#" aria-label="La Banda de Sarita, inicio">
+      <span class="logo-principal__marca" aria-hidden="true">BS</span>
+      <span>
+        <strong>La Banda<br>de Sarita</strong>
+        <small>Refugio de animales</small>
+      </span>
+    </a>
+
+    <input class="menu-toggle" id="menu-toggle" type="checkbox" aria-label="Abrir menú">
+    <label class="menu-boton" for="menu-toggle" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="menu-navegacion" aria-label="Navegación principal">
+      <a class="link-nav link-nav--activo" href="#inicio">Inicio</a>
+      <a class="link-nav" href="#nosotros">Nosotros</a>
+      <a class="link-nav" href="#adopcion">Adopción</a>
+      <a class="link-nav" href="#ayudar">Cómo ayudar</a>
+      <a class="link-nav" href="#historias">Historias</a>
+      <a class="link-nav" href="#contacto">Contacto</a>
+    </nav>
+
+    <a class="btn-primario encabezado-sitio__cta" href="#donar">Doná ahora <span aria-hidden="true">♡</span></a>
+  </header>
+
+  <main class="layout-principal">
+    <section class="hero-principal" id="inicio" aria-labelledby="titulo-principal">
+      <div class="hero-principal__contenido">
+        <p class="hero-principal__icono" aria-hidden="true">♡</p>
+        <h1 class="titulo-principal" id="titulo-principal">Rescatamos vidas, construimos <span>esperanza.</span></h1>
+        <p class="texto-cuerpo">En La Banda de Sarita cuidamos y acompañamos a animales que fueron abandonados o maltratados.</p>
+        <div class="hero-principal__acciones">
+          <a class="btn-primario" href="#ayudar">Conocé cómo ayudar</a>
+          <a class="btn-secundario" href="#nosotros">Conocé nuestra historia</a>
+        </div>
+      </div>
+      <figure class="hero-principal__media">
+        <img src="hero-perro.jpg">"
+      </figure>
+    </section>
+
+    <section class="seccion-ayuda" id="ayudar" aria-labelledby="titulo-ayuda">
+      <div class="seccion-ayuda__intro">
+        <h2 class="titulo-seccion" id="titulo-ayuda">Hay muchas formas de cambiar su destino</h2>
+      </div>
+
+      <article class="card-ayuda">
+        <span class="icono-ayuda" aria-hidden="true">♡</span>
+        <h3 class="titulo-card">Donaciones</h3>
+        <p class="texto-cuerpo">Tu aporte económico nos ayuda a cubrir alimentos, medicación y gastos veterinarios.</p>
+        <a href="#donar">Quiero donar</a>
+      </article>
+
+      <article class="card-ayuda">
+        <span class="icono-ayuda" aria-hidden="true">⌂</span>
+        <h3 class="titulo-card">Hogar de tránsito</h3>
+        <p class="texto-cuerpo">Brindá un espacio seguro y temporal para que puedan recuperarse.</p>
+        <a href="#contacto">Más información</a>
+      </article>
+
+      <article class="card-ayuda">
+        <span class="icono-ayuda" aria-hidden="true">✋</span>
+        <h3 class="titulo-card">Voluntariado</h3>
+        <p class="texto-cuerpo">Sumate como voluntario y ayudanos con tu tiempo, dedicación y amor.</p>
+        <a href="#contacto">Quiero ser voluntario</a>
+      </article>
+
+      <article class="card-ayuda">
+        <span class="icono-ayuda" aria-hidden="true">▣</span>
+        <h3 class="titulo-card">Doná insumos</h3>
+        <p class="texto-cuerpo">Alimentos, colchones, correas y más. Todo suma para mejorar su calidad de vida.</p>
+        <a href="#contacto">Ver necesidades</a>
+      </article>
+    </section>
+
+    <section class="seccion-adopciones" id="adopcion" aria-labelledby="titulo-adopciones">
+      <div class="seccion-adopciones__intro">
+        <p class="seccion-adopciones__huella" aria-hidden="true">●●</p>
+        <h2 class="titulo-seccion" id="titulo-adopciones">Encontrá a tu nuevo mejor amigo</h2>
+        <p class="texto-cuerpo">Dales un hogar lleno de amor.</p>
+        <a class="btn-primario" href="#contacto">Ver todos en adopción</a>
+      </div>
+
+      <div class="seccion-adopciones__lista" aria-label="Animales en adopción">
+        <article class="card-animal">
+          <img class="imagen-animal" src="luna.jpg" alt="Luna, perra en adopción">
+          <div class="card-animal__contenido">
+            <button class="card-animal__favorito" type="button" aria-label="Guardar a Luna">♡</button>
+            <h3 class="titulo-card">Luna</h3>
+            <p>Hembra | 1 año</p>
+            <span class="tag-animal">Juguetona</span>
+          </div>
+        </article>
+
+        <article class="card-animal">
+          <img class="imagen-animal" src="simba.jpg" alt="Simba, perro en adopción">
+          <div class="card-animal__contenido">
+            <button class="card-animal__favorito" type="button" aria-label="Guardar a Simba">♡</button>
+            <h3 class="titulo-card">Simba</h3>
+            <p>Macho | 2 años</p>
+            <span class="tag-animal">Cariñoso</span>
+          </div>
+        </article>
+
+        <article class="card-animal">
+          <img class="imagen-animal" src="rocky.jpg" alt="Rocky, perro en adopción">
+          <div class="card-animal__contenido">
+            <button class="card-animal__favorito" type="button" aria-label="Guardar a Rocky">♡</button>
+            <h3 class="titulo-card">Rocky</h3>
+            <p>Macho | 3 años</p>
+            <span class="tag-animal">Tranquilo</span>
+          </div>
+        </article>
+
+        <article class="card-animal">
+          <img class="imagen-animal" src="mora.jpg" alt="Mora, perra en adopción">
+          <div class="card-animal__contenido">
+            <button class="card-animal__favorito" type="button" aria-label="Guardar a Mora">♡</button>
+            <h3 class="titulo-card">Mora</h3>
+            <p>Hembra | 2 años</p>
+            <span class="tag-animal">Sociable</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion-impacto" aria-labelledby="titulo-impacto">
+      <h2 class="titulo-seccion" id="titulo-impacto">Nuestro trabajo en números</h2>
+      <article class="card-metrica">
+        <span aria-hidden="true">♡</span>
+        <strong>1200+</strong>
+        <p>Animales rescatados</p>
+      </article>
+      <article class="card-metrica">
+        <span aria-hidden="true">⌂</span>
+        <strong>980+</strong>
+        <p>Adopciones exitosas</p>
+      </article>
+      <article class="card-metrica">
+        <span aria-hidden="true">●</span>
+        <strong>200+</strong>
+        <p>Voluntarios activos</p>
+      </article>
+      <article class="card-metrica">
+        <span aria-hidden="true">+</span>
+        <strong>365</strong>
+        <p>Días al año trabajando</p>
+      </article>
+    </section>
+
+    <section class="seccion-historias" id="historias" aria-labelledby="titulo-historias">
+      <div class="seccion-historias__texto">
+        <h2 class="titulo-seccion" id="titulo-historias">Historias que nos motivan</h2>
+        <p class="texto-cuerpo">Cada rescate es una nueva oportunidad. Conocé algunas de las historias que cambiaron vidas.</p>
+        <a href="#contacto">Leer historias reales</a>
+      </div>
+      <div class="seccion-historias__galeria" aria-label="Historias de rescate">
+        <img class="imagen-contenido imagen-contenido--principal" src="historia-persona.jpg" alt="Persona abrazando a un perro rescatado">
+        <img class="imagen-contenido imagen-contenido--secundaria" src="historia-gato.jpg" alt="Gato rescatado en un hogar">
+      </div>
+    </section>
+
+    <section class="banner-donacion" id="donar" aria-labelledby="titulo-donacion">
+      <div>
+        <h2 class="titulo-seccion" id="titulo-donacion">Tu ayuda hace la diferencia</h2>
+        <p class="texto-cuerpo">Con tu aporte, podemos seguir rescatando, cuidando y dando una segunda oportunidad a quienes más lo necesitan.</p>
+        <a class="btn-primario" href="#contacto">Doná ahora</a>
+      </div>
+      <p class="banner-donacion__ilustracion" aria-hidden="true">♡</p>
+    </section>
+  </main>
+
+  <footer class="pie-sitio" id="contacto">
+    <div class="pie-sitio__marca">
+      <a class="logo-principal logo-principal--invertido" href="file:///C:/Users/Usuario/Documents/Codex/2026-06-23/desarrollar-el-sitio-en-html-y/outputs/index.html#">
+        <span class="logo-principal__marca" aria-hidden="true">BS</span>
+        <span>
+          <strong>La Banda<br>de Sarita</strong>
+          <small>Refugio de animales</small>
+        </span>
+      </a>
+      <p>Somos un refugio de animales sin fines de lucro en Florencio Varela.</p>
+    </div>
+
+    <nav aria-label="Navegación secundaria">
+      <h2>Navegación</h2>
+      <a href="#inicio">Inicio</a>
+      <a href="#adopcion">Adopción</a>
+      <a href="#ayudar">Cómo ayudar</a>
+      <a href="#historias">Historias</a>
+    </nav>
+
+    <section>
+      <h2>Cómo ayudar</h2>
+      <a href="#donar">Donaciones</a>
+      <a href="#contacto">Voluntariado</a>
+      <a href="#contacto">Hogar de tránsito</a>
+      <a href="#contacto">Doná insumos</a>
+    </section>
+
+    <address>
+      <h2>Contacto</h2>
+      <span>Florencio Varela, Buenos Aires</span>
+      <a href="mailto:labandadesarita@gmail.com">labandadesarita@gmail.com</a>
+      <a href="tel:+541112345678">11 6199 7307</a>
+    </address>
+
+    <section>
+      <h2>Seguinos</h2>
+      <div class="pie-sitio__redes" aria-label="Redes sociales">
+        <a class="social-item" href="#contacto" aria-label="Instagram">Ig</a>
+        <a class="social-item" href="#contacto" aria-label="Facebook">Fb</a>
+        <a class="social-item" href="#contacto" aria-label="TikTok">Tk</a>
+      </div>
+    </section>
+
+    <p class="pie-sitio__legal">© 2026 La Banda de Sarita - Refugio de Animales. Todos los derechos reservados.</p>
+  </footer>
+
+
+</body></html>
